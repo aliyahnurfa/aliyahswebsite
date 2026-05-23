@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  
+    <!--=============== REMIXICON ===============-->
+    <link
+      href="https://cdn.jsdelivr.net/npm/remixicon@4.5.0/fonts/remixicon.css"
+      rel="stylesheet"
+  />
+
+    <!--=============== CSS ===============-->
+    <link rel="stylesheet" href="assets aliyah/css/styles.css">
+
+
+    <title>Portofolio Website Aliyah</title>
+   </head>
+   <body>
+    <!--=============== NAVBAR ===============-->
+    <nav class="nav">
+      <div class="nav-menu" id="nav-menu">
+        <ul class="nav-list grid">
+          <li class="nav-item">
+            <a href="index.html" class="nav-link">
+              <i class="ri-home-4-line nav-icon"></i>
+              <h3 class="nav-name">Home</h3>
+            </a>
+          </li>
+
+          <li class="nav-item">
+            <a href="about.html" class="nav-link">
+              <i class="ri-user-3-line nav-icon"></i>
+              <h3 class="nav-name">About</h3>
+            </a>
+          </li>
+
+          <li class="nav-item">
+            <a href="skills.html" class="nav-link">
+              <i class="ri-lightbulb-line nav-icon"></i>
+              <h3 class="nav-name">Skills</h3>
+            </a>
+          </li>
+
+          <li class="nav-item">
+            <a href="education.html" class="nav-link">
+              <i class="ri-graduation-cap-line nav-icon"></i>
+              <h3 class="nav-name">Education</h3>
+            </a>
+          </li>
+
+          <li class="nav-item">
+            <a href="contact.html" class="nav-link active-link">
+              <i class="ri-mail-ai-line nav-icon"></i>
+              <h3 class="nav-name">Contact</h3>
+            </a>
+          </li>
+        </ul>
+
+        <i class="ri-close-line nav-close" id="nav-close"></i>
+      </div>
+
+      <div class="nav-toggle" id="nav-toggle">
+        <i class="ri-menu-line"></i>
+      </div>
+    </nav>
+
+    <!--=============== MAIN ===============-->
+    <main class="main">
+    <!--=============== CONTACT ===============-->
+    <section class="contact section">
+        <h2 class="section-title">Contact <span>Me</span></h2>
+
+        <div class="contact-container container grid">
+          <div class="contact-content grid">
+            <div class="contact-card">
+                <span class="contact-icon">
+                    <i class="ri-map-2-line"></i>
+                </span>
+
+                <div>
+                    <h3 class="contact-title">Alamat</h3>
+                    <p class="contact-data">Mungkid, Magelang</p>
+                </div>
+            </div>
+
+            <div class="contact-card">
+                <span class="contact-icon">
+                    <i class="ri-customer-service-2-line"></i>
+                </span>
+
+                <div>
+                    <h3 class="contact-title">Layanan</h3>
+                    <p class="contact-data">Menerima Berbagai Layanan</p>
+                </div>
+            </div>
+
+
+            <div class="contact-card">
+                <span class="contact-icon">
+                    <i class="ri-mail-line"></i>
+                </span>
+
+                <div>
+                    <h3 class="contact-title">Email</h3>
+                    <p class="contact-data">aliyahnurfatihah3@gmail.com</p>
+                </div>
+            </div>
+
+            <div class="contact-card">
+                <span class="contact-icon">
+                    <i class="ri-phone-line"></i>
+                </span>
+
+                <div>
+                    <h3 class="contact-title">Nomor HP</h3>
+                    <p class="contact-data">+821098765432</p>
+                </div>
+            </div>
+          </div>
+          
+           <form action="" class="contact-form grid" id="contact-form">
+            <div class="contact-group grid">
+                <div class="contact-form-div">
+                    <label for="" class="contact-form-label">
+                        Nama Lengkap <b>*</b>
+                    </label>
+
+                    <input type="text" class="contact-form-input" name="name" id="contact-name" />
+                </div>
+
+                <div class="contact-form-div">
+                    <label for="" class="contact-form-label">
+                        Alamat Email <b>*</b>
+                    </label>
+
+                    <input type="email" class="contact-form-input" name="email" id="contact-email" />
+                </div>
+            </div>
+
+                <div class="contact-form-div">
+                    <label for="" class="contact-form-label">
+                        Perihal <b>*</b>
+                    </label>
+
+                    <input type="text" class="contact-form-input" name="subject" id="contact-subject" />
+                </div>
+
+                <div class="contact-form-div contact-area">
+                    <label for="" class="contact-form-label">
+                        Pesan <b>*</b>
+                    </label>
+
+                    <textarea class="contact-form-input contact-form-area" name="message" 
+                    id="contact-message"></textarea>
+                </div>
+            
+
+                <button class="button contact-button">
+                    Send Message
+                    <span class="button-icon">
+                        <i class="ri-send-plane-2-line"></i>
+                    </span>
+                </button>
+
+                <p class="contact-message" id="message"></p>
+            
+           </form>
+        </div>
+    </section>
+    </main>
+    <!--=============== STYLE SWITCHER ===============-->
+    <div class="style-switcher" id="style-switcher">
+      <div class="switcher-toggler" id="switcher-toggler">
+        <i class="ri-settings-4-line"></i>
+      </div>
+
+      <div class="theme-toggler" id="theme-toggler">
+        <i class="ri-sun-line" id="theme-icon"></i>
+      </div>
+
+      <h3 class="switcher-title">Style Switcher</h3>
+
+      <div class="switcher-items">
+        <img src="assets aliyah/img/Belle (2).png" alt="Merah" class="theme-img" style="--hue: 45" />
+
+        <img src="assets aliyah/img/Rapunzel (2).png" alt="Kuning" class="theme-img" style="--hue: 271" />
+
+        <img src="assets aliyah/img/Cinderella.png" alt="Hijau" class="theme-img" style="--hue: 200" />
+
+        <img src="assets aliyah/img/Aurora.png" alt="Biru" class="theme-img" style="--hue: 339" />
+
+        <img src="assets aliyah/img/Tian.png" alt="Ungu" class="theme-img" style="--hue: 80" />
+
+        <img src="assets aliyah/img/Ariel (2).png" alt="Pink" class="theme-img" style="--hue: 0" />
+      </div>
+
+      <div class="switcher-close" id="switcher-close">&times;</div>
+    </div>
+
+    <!--=============== EMAIL JS ===============-->
+    <script type="text/javascript"
+        src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js">
+</script>
+
+    <!--=============== MAIN JS ===============-->
+    <script src="assets aliyah/js/main.js"></script>
+
+    <!--=============== CONTACT JS ===============-->
+    <script src="assets aliyah/js/contact.js"></script>
+    </body>
+</html> 
+    
